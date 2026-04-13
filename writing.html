@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing — Venkatesh Guruprasad</title>
+  <meta name="description" content="Articles and essays by Venkatesh Guruprasad on AI, data architecture, engineering, and enterprise technology." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="currentColor" class="logo-bg"/>
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="'Instrument Serif', serif" font-size="18" font-weight="400" fill="var(--color-bg)" letter-spacing="-0.5">VG</text>
+        </svg>
+        <span class="nav-logo-name">Venkatesh Guruprasad</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="writing.html" class="nav-link active">Writing</a></li>
+        <li><a href="experience.html" class="nav-link">Experience</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button data-theme-toggle aria-label="Switch to dark mode" class="theme-toggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div class="page-hero-inner">
+        <span class="section-label">Writing</span>
+        <h1 class="page-title">Articles & Essays</h1>
+        <p class="page-desc">Practitioner perspectives on AI, data architecture, enterprise engineering, and the intersection of technology and business — written over more than a decade.</p>
+      </div>
+    </div>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+      <div class="filter-bar-inner">
+        <span class="filter-label">Filter:</span>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="AI & ML">AI &amp; ML</button>
+        <button class="filter-btn" data-filter="Data">Data</button>
+        <button class="filter-btn" data-filter="Engineering">Engineering</button>
+        <button class="filter-btn" data-filter="FinTech">FinTech</button>
+        <button class="filter-btn" data-filter="Insights">Insights</button>
+      </div>
+    </div>
+
+    <!-- ARTICLES GRID -->
+    <div class="articles-main">
+      <div class="articles-full-grid" id="articlesGrid">
+
+        <article class="article-card" data-tags="AI & ML,Engineering">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">AI &amp; ML</span>
+              <span class="article-tag">Engineering</span>
+              <time class="article-date">May 2025</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=ai-powered-development">AI-Powered Development the new Gold Standard</a></h2>
+            <p class="article-excerpt">In the next 5–10 years, AI-driven development will redefine how software is built — delivering faster innovation, lower costs, and higher quality. Companies that embrace this transformation now will outpace competitors and unlock new value streams.</p>
+            <a href="article.html?id=ai-powered-development" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="AI & ML,Data">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">AI &amp; ML</span>
+              <span class="article-tag">Data</span>
+              <time class="article-date">May 2024</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=llm-structured-data">LLM on Structured Data Sets</a></h2>
+            <p class="article-excerpt">A synopsis of current challenges and research directions for integrating Large Language Models with structured data — a key focus area for enterprise data architects navigating the AI transformation.</p>
+            <a href="article.html?id=llm-structured-data" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="AI & ML,Data">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">AI &amp; ML</span>
+              <span class="article-tag">Data</span>
+              <time class="article-date">Sep 2023</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=llms-pdf-extraction">LLMs and PDF Data Extraction</a></h2>
+            <p class="article-excerpt">A practical proposal for solving PDF data extraction using LLMs — with pitfalls, OCR engine options, and system design considerations for semi-structured and unstructured documents.</p>
+            <a href="article.html?id=llms-pdf-extraction" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="Data">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">Data</span>
+              <time class="article-date">Nov 2018</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=self-service-analytics">Self Service Analytics</a></h2>
+            <p class="article-excerpt">What does "self-service analytics" really mean? Breaking down the distinction between reporting and true analytics, and what it takes to build a platform empowering non-technical business users.</p>
+            <a href="article.html?id=self-service-analytics" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="AI & ML">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">AI &amp; ML</span>
+              <time class="article-date">Apr 2018</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=deep-learning">Fundamentals of Deep Learning for Non-Technical Audiences</a></h2>
+            <p class="article-excerpt">Demystifying neural networks and deep learning for product managers and business leaders who need to work with data science teams without getting lost in the math.</p>
+            <a href="article.html?id=deep-learning" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="FinTech">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">FinTech</span>
+              <time class="article-date">Jul 2018</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=contactless-payments">Contactless Payments Still Sucks</a></h2>
+            <p class="article-excerpt">A first-hand critique of contactless payment adoption — the user experience gaps, the merchant inconsistencies, and why the technology hasn't delivered on its promise despite widespread deployment.</p>
+            <a href="article.html?id=contactless-payments" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="Data">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">Data</span>
+              <time class="article-date">Mar 2017</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=data-science-1">Kick Start Your Company's Data Science Practice (Part 1)</a></h2>
+            <p class="article-excerpt">The first of a two-part series on building a data science capability from scratch — covering organizational readiness, executive sponsorship, and avoiding the most common traps.</p>
+            <a href="article.html?id=data-science-1" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="Data">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">Data</span>
+              <time class="article-date">Mar 2017</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=data-science-2">Kick Start Your Company's Data Science Practice (Part 2)</a></h2>
+            <p class="article-excerpt">Tools, technologies, and the art of building the right team composition — why picking the stack is as much about the people as it is about the software.</p>
+            <a href="article.html?id=data-science-2" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="Data">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">Data</span>
+              <time class="article-date">Feb 2016</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=power-bi">The Power of Power BI</a></h2>
+            <p class="article-excerpt">An early hands-on exploration of Microsoft Power BI when it first launched — capabilities, limitations, and how it compares to entrenched BI tools for enterprise deployments.</p>
+            <a href="article.html?id=power-bi" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="Data">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">Data</span>
+              <time class="article-date">Feb 2016</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=why-analytics">Why You Need to Focus on Analytics</a></h2>
+            <p class="article-excerpt">Analytics is a necessary discipline for modern organizations. A practical case for why data-driven decision-making must be a strategic priority — not a departmental experiment.</p>
+            <a href="article.html?id=why-analytics" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="AI & ML,Insights">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">AI &amp; ML</span>
+              <span class="article-tag">Insights</span>
+              <time class="article-date">May 2017</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=retail-overhaul">Retail Experience in Stores Needs a Major Overhaul</a></h2>
+            <p class="article-excerpt">Why traditional retailers are struggling — and why the answer isn't just e-commerce. The physical store experience needs a fundamental rethink powered by data and personalization.</p>
+            <a href="article.html?id=retail-overhaul" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="FinTech">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">FinTech</span>
+              <time class="article-date">Nov 2017</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=customer-refunds">Solving Customer Refund Challenges from Billers</a></h2>
+            <p class="article-excerpt">A first-hand look at why getting a refund from a biller takes so long — the systemic, technical, and operational reasons behind the friction, and how technology can solve it.</p>
+            <a href="article.html?id=customer-refunds" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="Insights">
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-tag">Insights</span>
+              <time class="article-date">Jan 2021</time>
+            </div>
+            <h2 class="article-title"><a href="article.html?id=reflections-2020">My Reflections of 2020</a></h2>
+            <p class="article-excerpt">Not all things were negative in 2020. A personal look back at what the pandemic year taught about resilience, remote leadership, and the acceleration of technology adoption.</p>
+            <a href="article.html?id=reflections-2020" class="article-read-more">Read article →</a>
+          </div>
+        </article>
+
+      </div><!-- /articles-full-grid -->
+    </div><!-- /articles-main -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="currentColor" class="logo-bg"/>
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="'Instrument Serif', serif" font-size="18" fill="var(--color-bg)" letter-spacing="-0.5">VG</text>
+        </svg>
+        <span>Venkatesh Guruprasad</span>
+      </div>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="writing.html">Writing</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://linkedin.com/in/venkat-guru" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <p class="footer-copy">© 2026 Venkatesh Guruprasad · Phoenixville, PA</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    // Filter logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#articlesGrid .article-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        cards.forEach(card => {
+          const tags = card.dataset.tags || '';
+          card.classList.toggle('hidden', f !== 'all' && !tags.includes(f));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — Venkatesh Guruprasad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="currentColor" class="logo-bg"/>
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="'Instrument Serif', serif" font-size="18" font-weight="400" fill="var(--color-bg)" letter-spacing="-0.5">VG</text>
+        </svg>
+        <span class="nav-logo-name">Venkatesh Guruprasad</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="writing.html" class="nav-link active">Writing</a></li>
+        <li><a href="experience.html" class="nav-link">Experience</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button data-theme-toggle aria-label="Switch to dark mode" class="theme-toggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="article-page" id="articleContent">
+      <a href="writing.html" class="back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Writing
+      </a>
+      <div id="articleInner"><!-- populated by JS --></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="currentColor" class="logo-bg"/>
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="'Instrument Serif', serif" font-size="18" fill="var(--color-bg)" letter-spacing="-0.5">VG</text>
+        </svg>
+        <span>Venkatesh Guruprasad</span>
+      </div>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="writing.html">Writing</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 Venkatesh Guruprasad · Phoenixville, PA</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    const articles = {
+      'ai-powered-development': {
+        title: 'AI-Powered Development the new Gold Standard',
+        date: 'May 18, 2025',
+        tags: ['AI & ML', 'Engineering'],
+        body: `
+          <h2>Beyond SDLC: Unlocking Business Value with AI-Powered Development</h2>
+          <p>In the next 5–10 years, AI-driven development will redefine how software is built — delivering faster innovation, lower costs, and higher quality. Companies that embrace this transformation now will outpace competitors and unlock new value streams, while those who cling to traditional methods risk falling behind.</p>
+          <h3>Traditional SDLC: Reliable but Rigid</h3>
+          <p>Traditional Software Development Life Cycle (SDLC) methodologies — Waterfall, Agile, and their variants — have served organizations well for decades. They provide structure, predictability, and a clear chain of accountability. Requirements are gathered, specifications are written, code is developed, tested, and deployed on a defined schedule.</p>
+          <p>But this model has inherent bottlenecks. The feedback loop between business need and shipped feature can span weeks or months. Refactoring is expensive. Documentation drifts from reality. And skilled engineers spend significant time on repetitive, low-value tasks.</p>
+          <h3>The AI-Augmented Development Model</h3>
+          <p>AI-powered development doesn't replace the SDLC — it accelerates and augments every stage of it. At the requirements stage, AI can help extract and formalize ambiguous business requirements. During design, AI can suggest architecture patterns and flag potential scalability issues. In development, AI copilots reduce boilerplate and catch bugs before they reach testing.</p>
+          <p>The result is a compounding efficiency gain: each sprint delivers more value with less friction.</p>
+          <h3>The Strategic Imperative</h3>
+          <p>The companies that will win the next decade are those building AI-augmented development pipelines today. Not as a technology experiment — but as a core operational strategy. The time to invest in this capability is now, while the adoption gap is still wide.</p>
+          <p>For senior technology leaders, the question is no longer <em>whether</em> to embrace AI-driven development — it's <em>how fast</em> you can build the organizational capability to execute on it.</p>
+        `
+      },
+      'llm-structured-data': {
+        title: 'LLM on Structured Data Sets',
+        date: 'May 13, 2024',
+        tags: ['AI & ML', 'Data'],
+        body: `
+          <h2>Large Language Models on Structured Data Sets: A Synopsis of Current Challenges and Research Directions</h2>
+          <p>The integration of Large Language Models (LLMs) with structured data sets has become a focal point of discussion among senior technical leaders responsible for data architecture. This summary encapsulates the essence of recent conversations and research efforts aimed at understanding and optimizing the use of LLMs in the context of structured data.</p>
+          <h3>The Core Challenge</h3>
+          <p>LLMs were designed for natural language — they excel at understanding and generating human text. Structured data (relational tables, CSV files, SQL databases) presents a fundamentally different problem. The model must understand schema, data types, relationships, and the semantic meaning of columns and values — none of which is obvious from the raw data representation.</p>
+          <h3>Current Research Directions</h3>
+          <p>Several approaches are being actively explored. Text-to-SQL models attempt to translate natural language questions directly into SQL queries. Table QA systems flatten or serialize tabular data into token sequences the model can process. Retrieval-augmented approaches dynamically fetch relevant rows and metadata before generation.</p>
+          <p>Each approach has distinct tradeoffs in accuracy, latency, and cost — and the right choice depends heavily on the nature of the data and the query patterns your users need to support.</p>
+          <h3>Practical Guidance for Enterprise Data Leaders</h3>
+          <p>For organizations building AI products on top of structured enterprise data, the key insight is that <strong>schema quality is everything</strong>. Well-named columns with rich metadata dramatically improve LLM accuracy. Investing in data catalog and data governance infrastructure is now, effectively, AI infrastructure investment.</p>
+        `
+      },
+      'llms-pdf-extraction': {
+        title: 'LLMs and PDF Data Extraction',
+        date: 'September 20, 2023',
+        tags: ['AI & ML', 'Data'],
+        body: `
+          <h2>A Practical Proposal for PDF Data Extraction Using LLMs</h2>
+          <p>PDF data extraction using Large Language Models represents one of the most commercially valuable — and technically complex — applications of modern AI. The combination of layout complexity, mixed content types (text, tables, images), and the sheer volume of enterprise PDFs makes this a rich problem space.</p>
+          <h3>The System Schematic</h3>
+          <p>A robust PDF extraction system requires multiple coordinated components: an OCR engine to convert scanned content to machine-readable text, a document segmentation layer to identify logical sections, and an LLM layer to understand context and extract structured information.</p>
+          <h3>Key Considerations</h3>
+          <p><strong>1. OCR Engine Selection.</strong> Not all OCR engines are created equal. There are 50+ options available, including open-source solutions like Tesseract and commercial offerings from Google Cloud, Azure, and ABBYY. The choice should be driven by document quality, language requirements, and the nature of the content (handwritten vs. printed, charts vs. text).</p>
+          <p><strong>2. Context Window Constraints.</strong> Large PDFs will exceed the context window of most LLMs. A chunking strategy — dividing documents into overlapping segments — is essential. The overlap ensures that information at chunk boundaries isn't lost.</p>
+          <p><strong>3. Output Validation.</strong> LLMs can hallucinate. Any production extraction pipeline must include output validation against expected schemas, confidence scoring, and a human-in-the-loop review workflow for low-confidence extractions.</p>
+          <h3>Where to Start</h3>
+          <p>Begin with a small, well-defined document type with consistent structure. Build the extraction pipeline, validate the output quality, and iterate. Don't attempt to solve all document types simultaneously — that path leads to an architecture that handles none of them well.</p>
+        `
+      },
+      'self-service-analytics': {
+        title: 'Self Service Analytics',
+        date: 'November 14, 2018',
+        tags: ['Data'],
+        body: `
+          <h2>What Is Self-Service Analytics, Really?</h2>
+          <p>The term "self-service analytics" gets thrown around frequently — but it's worth distinguishing what it actually means versus what it's often mistaken for.</p>
+          <p><strong>Self-Service Reporting</strong> is the concept where business users (semi-technical or non-technical) can easily bring all their data within the enterprise into one environment to quickly create reports, charts, and dashboards.</p>
+          <p><strong>Self-Service Analytics</strong> goes further. It's the concept where those same users can easily bring all their data into one environment to quickly create <em>predictive insights</em> — not just backward-looking reports.</p>
+          <h3>The Critical Distinction</h3>
+          <p>Reporting answers "what happened." Analytics answers "what will happen, and why." The tools to support each are different. The skill sets required are different. And the organizational readiness requirements are very different.</p>
+          <p>Many organizations invest in self-service reporting platforms and declare victory on analytics. They haven't. They've built a faster rearview mirror — not a map.</p>
+          <h3>Building a True Self-Service Analytics Platform</h3>
+          <p>A genuine self-service analytics environment requires three things: clean, well-governed data that users can trust; tooling that exposes statistical and predictive capabilities without requiring data science expertise; and organizational change management to build data literacy at scale.</p>
+          <p>The technology is the easy part. The culture change is the hard part. And it must be driven from the top.</p>
+        `
+      },
+      'deep-learning': {
+        title: 'Fundamentals of Deep Learning for Non-Technical Audiences',
+        date: 'April 2, 2018',
+        tags: ['AI & ML'],
+        body: `
+          <h2>Neural Networks Without the Math</h2>
+          <p>As a product manager and technology leader who works alongside data science teams, I've needed to develop a working mental model of how deep learning works — without needing to implement it myself. This article is for people in the same position.</p>
+          <h3>The Basic Idea</h3>
+          <p>A neural network is a computational system loosely inspired by the structure of the human brain. It consists of layers of interconnected nodes ("neurons") that transform an input into an output through a series of learned transformations.</p>
+          <p>The key word is "learned." The network starts with random weights and improves its predictions through exposure to large amounts of labeled training data — a process called backpropagation.</p>
+          <h3>Why "Deep"?</h3>
+          <p>"Deep" refers to the number of layers between the input and output. A shallow network has one or two hidden layers. A deep network can have dozens or hundreds. Each additional layer allows the model to learn increasingly abstract representations of the input data.</p>
+          <h3>What You Need to Know as a Leader</h3>
+          <p>You don't need to understand the math. You need to understand what deep learning can and cannot do, what kinds of data and volume are required to train effective models, and what "good enough" accuracy means in your specific business context. These are the conversations that drive good AI product decisions.</p>
+        `
+      },
+      'contactless-payments': {
+        title: 'Contactless Payments Still Sucks',
+        date: 'July 2018',
+        tags: ['FinTech'],
+        body: `
+          <h2>A Practitioner's Honest Assessment</h2>
+          <p>I recently started exploring contactless payments on my phone. The technology promises a seamless, tap-and-pay experience that should be faster and safer than swiping a physical card. The reality is more complicated.</p>
+          <h3>The Inconsistency Problem</h3>
+          <p>The single biggest failure of contactless payment adoption is inconsistency. Some merchants have terminals that technically support NFC but have it disabled. Others have terminals that work intermittently. The user experience varies so dramatically from store to store that consumers lose confidence in the technology entirely.</p>
+          <h3>The Trust Gap</h3>
+          <p>Consumers are reluctant to rely on a payment method that might fail at checkout. The embarrassment of a failed transaction — with a line behind you — is a powerful deterrent. Until contactless payments have a near-100% success rate, adoption will remain below its potential.</p>
+          <h3>The Path Forward</h3>
+          <p>The solution isn't more technology. It's better standardization, merchant training, and terminal maintenance. The hardware infrastructure exists. What's lacking is the operational discipline to make it work consistently at every point of sale. Until that problem is solved, contactless payments will continue to underdeliver on their promise.</p>
+        `
+      }
+    };
+
+    // Default content for articles not in the map
+    const defaultContent = (id) => ({
+      title: id.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
+      date: 'Published on LinkedIn',
+      tags: ['Insights'],
+      body: `<p>This article was originally published on LinkedIn. <a href="https://linkedin.com/in/venkat-guru" target="_blank" rel="noopener" style="color:var(--color-primary)">View on LinkedIn →</a></p>`
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id') || '';
+    const article = articles[id] || defaultContent(id);
+
+    document.title = article.title + ' — Venkatesh Guruprasad';
+
+    const tagHtml = article.tags.map(t => `<span class="article-tag">${t}</span>`).join('');
+    document.getElementById('articleInner').innerHTML = `
+      <header class="article-page-header">
+        <div class="article-page-tags">${tagHtml}</div>
+        <h1 class="article-page-title">${article.title}</h1>
+        <div class="article-page-meta">Venkatesh Guruprasad · ${article.date}</div>
+      </header>
+      <div class="article-body">${article.body}</div>
+      <div style="margin-top: var(--space-16); padding-top: var(--space-8); border-top: 1px solid var(--color-divider);">
+        <a href="writing.html" class="back-link">← Back to all writing</a>
+      </div>
+    `;
+  </script>
+</body>
+</html>
